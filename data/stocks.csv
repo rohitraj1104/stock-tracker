@@ -1,4 +1,5 @@
 date,ticker,company,broker,rating,price_target,current_price,finnhub_target_mean,finnhub_target_high,finnhub_target_low,finnhub_analyst_count,consensus_strong_buy,consensus_buy,consensus_hold,consensus_sell,consensus_period,source_name,source
+2026-12-01,AI,,Stifel,Buy,$100.00,$10.46,,,,,1,0,9,8,2026-11-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/palantir-gets-two-wall-street-031746906.html
 2026-11-18,UBS,,Wells Fargo,Add,$3.40,$45.65,,,,,6,8,9,2,2026-11-01,Finviz,https://finviz.com//news/424900/godaddy-inc-to-present-at-the-ubs-global-technology-and-ai-conference-and-wells-fargo-10th-annual-tmt-summit
 2026-11-13,YSS,,Jefferies,Positive,$12.50,$5.79,,,,,4,4,10,0,2026-11-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/yss-stock-sinks-record-low-183211891.html
 2026-11-11,UBS,,Ubs,Buy,$1.30,$49.39,,,,,6,8,9,2,2026-11-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/bumble-earnings-back-seat-1-192000679.html
@@ -28,10 +29,10 @@ date,ticker,company,broker,rating,price_target,current_price,finnhub_target_mean
 2026-08-21,UBS,,Ubs,Buy,$8100.00,$53.33,,,,,6,7,9,3,2026-08-01,Finviz,https://finance.yahoo.com/m/cd8c42e9-1eef-3b98-83aa-11743faaff45/ubs-sees-s%26p-500-at-8%2C100-but.html
 2026-08-18,LCN,,Goldman Sachs,Buy,$410.00,,,,,,,,,,,Finviz,https://finviz.com//news/383334/goldman-sachs-agrees-deal-to-buy-lcn-capital-partners-for-up-to-410-million
 2026-08-14,AMD,,Bank Of America,Top Pick,$5.05,$506.46,,,,,16,32,10,0,2026-08-01,Finviz,https://finance.yahoo.com/m/e3902946-0310-3069-be6b-f3d7aca21433/bank-of-america%E2%80%99s-top-pick.html
-2026-08-13,S,,Jefferies,Buy,$500.00,$22.77,,,,,12,16,16,0,2026-08-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/jefferies-sees-buying-opportunity-p-140244849.html
 2026-08-13,TJX,,Jefferies,Buy,$1.00,$152.91,,,,,11,11,3,1,2026-08-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/jefferies-upgrades-five-below-buy-134555177.html
-2026-08-12,ETF,,Goldman Sachs,Buy,$2.25,,,,,,,,,,,Finviz,https://qz.com/goldman-sachs-acquire-neos-investments-etf-081226
+2026-08-13,S,,Jefferies,Buy,$500.00,$22.77,,,,,12,16,16,0,2026-08-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/jefferies-sees-buying-opportunity-p-140244849.html
 2026-08-12,ONONON,Downgraded by,Raymond James FinancialSubscribe to MarketBeat All Access for the firm's recommendation accuracy rating,Strong BuySubscribe to MarketBeat All Access for the analyst's recommendation accuracy rating,$0.70,,,,,,,,,,,MarketBeat Upgrades,https://www.marketbeat.com/stocks/NYSE/ONON/forecast/
+2026-08-12,ETF,,Goldman Sachs,Buy,$2.25,,,,,,,,,,,Finviz,https://qz.com/goldman-sachs-acquire-neos-investments-etf-081226
 2026-08-11,B,,B. Riley,Buy,$9.10,$40.84,,,,,6,9,4,0,2026-08-01,Finviz,https://finance.yahoo.com/m/fd83d065-20a6-3904-b3ba-3ec5e98d8ebe/b.-riley-keeps-riot-at-buy.html
 2026-08-10,UBER,,Jefferies,Add,$1.00,$77.27,,,,,15,34,7,1,2026-08-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/jefferies-adds-uber-franchise-picks-133416963.html
 2026-08-10,ACHR,,Ubs,Buy,$16.28,$6.53,,,,,2,9,4,0,2026-08-01,Finviz,https://www.investors.com/news/archer-aviation-achr-boeing-wisk-aero-skygrid-insitu-acquisition?mod=IBD_FV
