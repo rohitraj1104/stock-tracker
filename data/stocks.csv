@@ -1,8 +1,9 @@
 date,ticker,company,broker,rating,price_target,current_price,finnhub_target_mean,finnhub_target_high,finnhub_target_low,finnhub_analyst_count,consensus_strong_buy,consensus_buy,consensus_hold,consensus_sell,consensus_period,source_name,source
+2026-12-21,XPO,,Wells Fargo,Top Pick,$2027.00,$188.44,,,,,8,16,5,1,2026-12-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-top-picks-211334029.html
 2026-12-18,GROW,,Citi,Buy,$2013.00,$2.17,,,,,,,,,,Finviz,https://finance.yahoo.com/markets/commodities/articles/frank-talk-gold-having-worst-180200421.html
 2026-12-17,CEO,,Citi,Buy,$1.00,,,,,,,,,,,Finviz,https://www.barrons.com/articles/dollar-general-stock-ceo-retail-1b829a0f?mod=bar_FV
-2026-12-11,SW,,Bofa,Buy,$7.58,$38.04,,,,,7,16,3,0,2026-12-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/bofa-names-two-european-paper-025221393.html
 2026-12-11,GS,,Goldman Sachs,Buy,$3.00,$790.64,,,,,6,12,14,0,2026-12-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-outlines-3-buy-052523507.html
+2026-12-11,SW,,Bofa,Buy,$7.58,$38.04,,,,,7,16,3,0,2026-12-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/bofa-names-two-european-paper-025221393.html
 2026-12-10,TD,,Cowen,Top Pick,$3.16,$112.54,,,,,5,10,6,1,2026-12-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/td-cowen-names-under-radar-022857097.html
 2026-12-02,JP,,Jp Morgan,Overweight,$7.00,,,,,,,,,,,Finviz,https://finance.yahoo.com/markets/stocks/articles/jp-morgan-stays-overweight-european-120000980.html
 2026-12-01,AI,,Stifel,Buy,$100.00,$10.46,,,,,1,0,9,8,2026-11-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/palantir-gets-two-wall-street-031746906.html
@@ -18,8 +19,8 @@ date,ticker,company,broker,rating,price_target,current_price,finnhub_target_mean
 2026-10-26,ADT,,Ubs,Add,$20.00,$6.90,,,,,2,3,5,1,2026-10-01,Finviz,https://finviz.com//news/408015/adts-cash-machine-is-humming-but-shrinking-subscriber-adds-remain-the-real-test
 2026-10-23,WFC,,Wells Fargo,Top Pick,$3.00,$82.35,,,,,6,14,10,0,2026-10-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-top-pick-160959144.html
 2026-10-22,RBC,,Rbc,Buy,$7.71,$473.95,,,,,4,7,2,0,2026-10-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/aevex-stock-rebounds-32-crash-170816977.html
-2026-10-19,AMZN,,Morgan Stanley,Top Pick,$5.38,$263.52,,,,,20,49,5,0,2026-09-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/amzn-stock-set-best-day-174858785.html
 2026-10-19,NVDA,,Goldman Sachs,Buy,$2.00,$218.10,,,,,24,41,3,1,2026-09-01,Finviz,https://finance.yahoo.com/markets/stocks/article/coreweave-stock-attempts-to-rebound-on-goldman-sachs-upgrade-to-buy-171325223.html
+2026-10-19,AMZN,,Morgan Stanley,Top Pick,$5.38,$263.52,,,,,20,49,5,0,2026-09-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/amzn-stock-set-best-day-174858785.html
 2026-10-16,FOX,,Bank Of America,Buy,$1.00,$57.56,,,,,5,11,10,1,2026-09-01,Finviz,https://finance.yahoo.com/media-advertising/articles/fox-upgraded-buy-bank-america-160100884.html
 2026-10-15,KMX,,Bank Of America,Buy,$1.00,$52.26,,,,,4,3,17,1,2026-09-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/carmax-upgraded-buy-bank-america-164800643.html
 2026-10-14,MS,,Morgan Stanley,Top Pick,$26.00,$179.49,,,,,8,12,12,0,2026-09-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-names-top-pick-161805229.html
