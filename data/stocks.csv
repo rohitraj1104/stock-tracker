@@ -1,4 +1,5 @@
 date,ticker,company,broker,rating,price_target,current_price,finnhub_target_mean,finnhub_target_high,finnhub_target_low,finnhub_analyst_count,consensus_strong_buy,consensus_buy,consensus_hold,consensus_sell,consensus_period,source_name,source
+2026-12-24,FDA,,Jefferies,Buy,$3.00,,,,,,,,,,,Finviz,https://finance.yahoo.com/healthcare/articles/sharkninja-sell-off-over-fda-163000393.html
 2026-12-22,ARWR,,Piper Sandler,Top Pick,$2027.00,$43.74,,,,,7,12,2,0,2026-12-01,Finviz,https://finance.yahoo.com/healthcare/articles/piper-sandler-names-top-picks-183211690.html
 2026-12-21,XPO,,Wells Fargo,Top Pick,$2027.00,$188.44,,,,,8,16,5,1,2026-12-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-top-picks-211334029.html
 2026-12-18,GROW,,Citi,Buy,$2013.00,$2.17,,,,,,,,,,Finviz,https://finance.yahoo.com/markets/commodities/articles/frank-talk-gold-having-worst-180200421.html
@@ -15,9 +16,9 @@ date,ticker,company,broker,rating,price_target,current_price,finnhub_target_mean
 2026-11-05,US,,Bofa,Buy,$8.10,,,,,,,,,,,Finviz,https://finance.yahoo.com/markets/stocks/articles/costco-retains-bofa-buy-october-192000711.html
 2026-11-04,T,,Citi,Positive,$1.00,$21.84,,,,,8,11,12,1,2026-11-01,Finviz,https://finviz.com//news/415672/citius-oncologys-positive-quality-of-life-data-for-lymphir-denileukin-diftitox-cxdl-in-relapsed-or-refractory-cutaneous-t-cell-lymphoma-presented-at-premier-global-cltg-congress-in-europe
 2026-11-03,MS,,Morgan Stanley,Buy,$2.30,$186.76,,,,,8,13,12,0,2026-11-01,Finviz,https://qz.com/morgan-stanley-baldwin-insurance-loans-dell-110326
-2026-10-26,ADT,,Ubs,Add,$20.00,$6.90,,,,,2,3,5,1,2026-10-01,Finviz,https://finviz.com//news/408015/adts-cash-machine-is-humming-but-shrinking-subscriber-adds-remain-the-real-test
-2026-10-26,J,,J.P. Morgan,Add,$1.00,$146.89,,,,,6,12,6,0,2026-10-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/rockefeller-adds-j-p-morgan-183006554.html
 2026-10-26,RBC,,Rbc,Positive,$46.00,$480.25,,,,,4,7,2,0,2026-10-01,Finviz,https://finance.yahoo.com/economy/policy/articles/rupture-rbcs-ceo-stays-positive-185339157.html
+2026-10-26,J,,J.P. Morgan,Add,$1.00,$146.89,,,,,6,12,6,0,2026-10-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/rockefeller-adds-j-p-morgan-183006554.html
+2026-10-26,ADT,,Ubs,Add,$20.00,$6.90,,,,,2,3,5,1,2026-10-01,Finviz,https://finviz.com//news/408015/adts-cash-machine-is-humming-but-shrinking-subscriber-adds-remain-the-real-test
 2026-10-23,WFC,,Wells Fargo,Top Pick,$3.00,$82.35,,,,,6,14,10,0,2026-10-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-top-pick-160959144.html
 2026-10-22,RBC,,Rbc,Buy,$7.71,$473.95,,,,,4,7,2,0,2026-10-01,Finviz,https://finance.yahoo.com/markets/stocks/articles/aevex-stock-rebounds-32-crash-170816977.html
 2026-10-19,NVDA,,Goldman Sachs,Buy,$2.00,$218.10,,,,,24,41,3,1,2026-09-01,Finviz,https://finance.yahoo.com/markets/stocks/article/coreweave-stock-attempts-to-rebound-on-goldman-sachs-upgrade-to-buy-171325223.html
